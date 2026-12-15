@@ -79,16 +79,13 @@ D14 and D15 are the two pins at the top of the CN5 header, above AREF and GND.
 ---
 
 ## Import into STM32CubeIDE
-
-The folder is a complete CubeIDE project (`.project` + `.cproject`, `Core/Inc`, `Core/Src`, `Core/Startup`, linker script).
-
 1. **File → Import… → General → Existing Projects into Workspace → Next**.
 2. **Select root directory:** browse to this `keypad_lock` folder. `keypad_lock` appears ticked under *Projects*.
-3. Leave **Copy projects into workspace** *unticked* to work on these files directly, or tick it to work on a copy in `workspace_2.2.0`. → **Finish**.
+3. Leave **Copy projects into workspace** *unticked* to work on these files directly, or tick it to work on a copy into your workspace. → **Finish**.
 4. **Project → Build Project** (hammer icon). Output goes to `Debug/keypad_lock.elf`.
 5. Plug in the Nucleo and choose **Run → Debug As → STM32 C/C++ Application**. Accept the default ST-LINK settings in the dialog. Press **Resume (F8)** to run.
 
-If CubeIDE asks to migrate or update the toolchain or project, accept it. The project has no `.ioc` file and does not use HAL, so CubeMX code generation is not involved. To get a `.bin`/`.hex` as well: **Project → Properties → C/C++ Build → Settings → MCU Post build outputs**, tick *Convert to binary/Intel Hex*.
+If CubeIDE asks to migrate or update the toolchain or project, accept it. The project has no `.ioc` file and does not use Hardware Abstraction Library (HAL), so CubeMX code generation is not involved. To get a `.bin`/`.hex` as well: **Project → Properties → C/C++ Build → Settings → MCU Post build outputs**, tick *Convert to binary/Intel Hex*.
 
 ### Without CubeIDE
 * `make` builds `build/keypad_lock.elf/.hex/.bin` with the same compiler flags as CubeIDE (needs `arm-none-eabi-gcc`). `make flash` programs the board with STM32CubeProgrammer. `make test` runs the host-side tests under AddressSanitizer: screens/state machine (58 checks), LCD driver against a simulated HD44780 (28), and OLED driver against a simulated SSD1306 (10; it also prints the OLED screen as ASCII art).
@@ -127,5 +124,3 @@ Makefile                      command-line build (optional)
 ```
 
 The CPU runs on the 16 MHz internal HSI oscillator, the reset default. The LCD bus runs at 100 kHz and the OLED bus at about 380 kHz.
-
-**Note:** this is a learning/demo lock. The PIN is stored in the flash in plain text. Do not use it to protect anything valuable.
