@@ -1,0 +1,228 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1240' height='1120' viewBox='0 0 1240 1120' xmlns:c2pa="http://c2pa.org/manifest">
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='30' y='40' font-family='Helvetica,Arial,sans-serif' font-size='24' font-weight='bold' fill='#111'>NUCLEO-F401RE keypad lock: breadboard wiring (20x4 LCD + OLED + keypad)</text>
+<text x='30' y='64' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#555'>16 jumper wires in total. Colours are only a suggestion; every wire is labelled at both ends. Power the Nucleo from USB.</text>
+<rect x='30' y='100' width='300' height='770' rx='14' fill='#f4f6fb' stroke='#3b4a6b' stroke-width='2'/>
+<text x='50' y='132' font-family='Helvetica,Arial,sans-serif' font-size='18' font-weight='bold' fill='#3b4a6b'>NUCLEO-F401RE</text>
+<text x='50' y='152' font-family='Helvetica,Arial,sans-serif' font-size='12' fill='#667'>header  /  Arduino pin  /  STM32 pin</text>
+<text x='50' y='189' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN6</text>
+<text x='110' y='189' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>+5V</text>
+<text x='180' y='189' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'></text>
+<line x1='330' x2='400' y1='184' y2='184' stroke='#d62728' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='184' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='189' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#d62728' font-weight='bold'>&#8594; +5V rail</text>
+<text x='50' y='233' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN6</text>
+<text x='110' y='233' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>GND</text>
+<text x='180' y='233' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'></text>
+<line x1='330' x2='400' y1='228' y2='228' stroke='#222222' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='228' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='233' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#222222' font-weight='bold'>&#8594; GND rail</text>
+<text x='50' y='277' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN6</text>
+<text x='110' y='277' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>3V3</text>
+<text x='180' y='277' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'></text>
+<line x1='330' x2='400' y1='272' y2='272' stroke='#ff7f0e' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='272' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='277' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#ff7f0e' font-weight='bold'>&#8594; OLED VCC (3.3 V only)</text>
+<line x1='40' x2='320' y1='294' y2='294' stroke='#d0d6e2'/>
+<text x='50' y='321' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN5</text>
+<text x='110' y='321' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>D14</text>
+<text x='180' y='321' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PB9</text>
+<line x1='330' x2='400' y1='316' y2='316' stroke='#1f77b4' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='316' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='321' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#1f77b4' font-weight='bold'>&#8594; LCD SDA</text>
+<text x='50' y='365' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN5</text>
+<text x='110' y='365' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>D15</text>
+<text x='180' y='365' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PB8</text>
+<line x1='330' x2='400' y1='360' y2='360' stroke='#e6b800' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='360' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='365' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#e6b800' font-weight='bold'>&#8594; LCD SCL</text>
+<line x1='40' x2='320' y1='382' y2='382' stroke='#d0d6e2'/>
+<text x='50' y='409' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN9</text>
+<text x='110' y='409' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>D7</text>
+<text x='180' y='409' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PA8</text>
+<line x1='330' x2='400' y1='404' y2='404' stroke='#9467bd' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='404' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='409' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#9467bd' font-weight='bold'>&#8594; OLED SCL</text>
+<text x='50' y='453' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN9</text>
+<text x='110' y='453' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>D5</text>
+<text x='180' y='453' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PB4</text>
+<line x1='330' x2='400' y1='448' y2='448' stroke='#2ca02c' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='448' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='453' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#2ca02c' font-weight='bold'>&#8594; OLED SDA</text>
+<line x1='40' x2='320' y1='470' y2='470' stroke='#d0d6e2'/>
+<text x='50' y='497' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN5</text>
+<text x='110' y='497' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>D9</text>
+<text x='180' y='497' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PC7</text>
+<line x1='330' x2='400' y1='492' y2='492' stroke='#17becf' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='492' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='497' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#17becf' font-weight='bold'>&#8594; Keypad 1  R1</text>
+<text x='50' y='541' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN5</text>
+<text x='110' y='541' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>D10</text>
+<text x='180' y='541' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PB6</text>
+<line x1='330' x2='400' y1='536' y2='536' stroke='#17becf' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='536' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='541' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#17becf' font-weight='bold'>&#8594; Keypad 2  R2</text>
+<text x='50' y='585' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN5</text>
+<text x='110' y='585' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>D11</text>
+<text x='180' y='585' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PA7</text>
+<line x1='330' x2='400' y1='580' y2='580' stroke='#17becf' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='580' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='585' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#17becf' font-weight='bold'>&#8594; Keypad 3  R3</text>
+<text x='50' y='629' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN5</text>
+<text x='110' y='629' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>D12</text>
+<text x='180' y='629' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PA6</text>
+<line x1='330' x2='400' y1='624' y2='624' stroke='#17becf' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='624' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='629' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#17becf' font-weight='bold'>&#8594; Keypad 4  R4</text>
+<line x1='40' x2='320' y1='646' y2='646' stroke='#d0d6e2'/>
+<text x='50' y='673' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN8</text>
+<text x='110' y='673' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>A0</text>
+<text x='180' y='673' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PA0</text>
+<line x1='330' x2='400' y1='668' y2='668' stroke='#e377c2' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='668' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='673' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#e377c2' font-weight='bold'>&#8594; Keypad 5  C1</text>
+<text x='50' y='717' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN8</text>
+<text x='110' y='717' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>A1</text>
+<text x='180' y='717' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PA1</text>
+<line x1='330' x2='400' y1='712' y2='712' stroke='#e377c2' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='712' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='717' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#e377c2' font-weight='bold'>&#8594; Keypad 6  C2</text>
+<text x='50' y='761' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN8</text>
+<text x='110' y='761' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>A2</text>
+<text x='180' y='761' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PA4</text>
+<line x1='330' x2='400' y1='756' y2='756' stroke='#e377c2' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='756' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='761' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#e377c2' font-weight='bold'>&#8594; Keypad 7  C3</text>
+<text x='50' y='805' font-family='Menlo,Consolas,monospace' font-size='14' fill='#667'>CN8</text>
+<text x='110' y='805' font-family='Menlo,Consolas,monospace' font-size='16' font-weight='bold' fill='#111'>A3</text>
+<text x='180' y='805' font-family='Menlo,Consolas,monospace' font-size='15' fill='#3b4a6b'>PB0</text>
+<line x1='330' x2='400' y1='800' y2='800' stroke='#e377c2' stroke-width='5' stroke-linecap='round'/>
+<circle cx='330' cy='800' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='410' y='805' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#e377c2' font-weight='bold'>&#8594; Keypad 8  C4</text>
+<text x='50' y='838' font-family='Helvetica,Arial,sans-serif' font-size='12' fill='#667'>D14/D15 are the top two pins of CN5</text>
+<text x='50' y='856' font-family='Helvetica,Arial,sans-serif' font-size='12' fill='#667'>(labelled SDA/SCL on the board).</text>
+<rect x='600' y='100' width='610' height='230' rx='10' fill='#2f8f3a' stroke='#1d5e25' stroke-width='2'/>
+<rect x='640' y='122' width='470' height='150' rx='4' fill='#3355cc' stroke='#1a2a66' stroke-width='3'/>
+<text x='655' y='155' font-family='Menlo,Consolas,monospace' font-size='19' fill='#e8f0ff' xml:space='preserve'>=== HW DETECTION ===</text>
+<text x='655' y='189' font-family='Menlo,Consolas,monospace' font-size='19' fill='#e8f0ff' xml:space='preserve'>MCU  F401RE 512KB  &#10003;</text>
+<text x='655' y='223' font-family='Menlo,Consolas,monospace' font-size='19' fill='#e8f0ff' xml:space='preserve'>LCD 0x27  OLED 0x3C&#10003;</text>
+<text x='655' y='257' font-family='Menlo,Consolas,monospace' font-size='19' fill='#e8f0ff' xml:space='preserve'>KPD  press a key...</text>
+<text x='640' y='312' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#fff' font-weight='bold'>2004A LCD 20x4 + I2C backpack (PCF8574)</text>
+<rect x='1140' y='140' width='56' height='150' rx='4' fill='#111' stroke='#000'/>
+<text x='1168' y='132' font-family='Helvetica,Arial,sans-serif' font-size='12' text-anchor='middle' fill='#fff'>backpack</text>
+<circle cx='1184' cy='164' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='1148' y='169' font-family='Menlo,Consolas,monospace' font-size='13' fill='#fff' font-weight='bold'>GND</text>
+<line x1='1184' x2='1184' y1='164' y2='164' stroke='#222222'/>
+<circle cx='1184' cy='198' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='1148' y='203' font-family='Menlo,Consolas,monospace' font-size='13' fill='#fff' font-weight='bold'>VCC</text>
+<line x1='1184' x2='1184' y1='198' y2='198' stroke='#d62728'/>
+<circle cx='1184' cy='232' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='1148' y='237' font-family='Menlo,Consolas,monospace' font-size='13' fill='#fff' font-weight='bold'>SDA</text>
+<line x1='1184' x2='1184' y1='232' y2='232' stroke='#1f77b4'/>
+<circle cx='1184' cy='266' r='6' fill='#c9a227' stroke='#7a5f00'/>
+<text x='1148' y='271' font-family='Menlo,Consolas,monospace' font-size='13' fill='#fff' font-weight='bold'>SCL</text>
+<line x1='1184' x2='1184' y1='266' y2='266' stroke='#e6b800'/>
+<rect x='900' y='348' width='14' height='14' fill='#222222'/>
+<text x='922' y='360' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#222222' font-weight='bold'>GND &#8594; GND rail</text>
+<rect x='900' y='374' width='14' height='14' fill='#d62728'/>
+<text x='922' y='386' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#d62728' font-weight='bold'>VCC &#8594; +5V rail</text>
+<rect x='900' y='400' width='14' height='14' fill='#1f77b4'/>
+<text x='922' y='412' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#1f77b4' font-weight='bold'>SDA &#8594; D14 (PB9)</text>
+<rect x='900' y='426' width='14' height='14' fill='#e6b800'/>
+<text x='922' y='438' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#e6b800' font-weight='bold'>SCL &#8594; D15 (PB8)</text>
+<text x='600' y='360' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#111' font-weight='bold'>LCD backpack, 4 wires:</text>
+<text x='600' y='382' font-family='Helvetica,Arial,sans-serif' font-size='13' fill='#555'>Match the names printed</text>
+<text x='600' y='400' font-family='Helvetica,Arial,sans-serif' font-size='13' fill='#555'>next to the backpack pins.</text>
+<text x='600' y='426' font-family='Helvetica,Arial,sans-serif' font-size='13' fill='#555'>Contrast: blue pot on the backpack.</text>
+<text x='600' y='444' font-family='Helvetica,Arial,sans-serif' font-size='13' fill='#555'>Keep the LED jumper fitted (backlight).</text>
+<rect x='900' y='520' width='150' height='140' rx='8' fill='#1d3f8f' stroke='#0d2050'/>
+<rect x='930' y='550' width='110' height='84' fill='#05070d'/>
+<text x='985' y='572' font-family='Menlo,Consolas,monospace' font-size='9' text-anchor='middle' fill='#9fd8ff'>SYSTEM UPTIME</text>
+<text x='985' y='598' font-family='Menlo,Consolas,monospace' font-size='18' text-anchor='middle' fill='#9fd8ff'>01:23:45</text>
+<text x='985' y='624' font-family='Menlo,Consolas,monospace' font-size='9' text-anchor='middle' fill='#9fd8ff'>OPEN 00:00:07</text>
+<circle cx='912' cy='556' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<line x1='912' x2='860' y1='556' y2='556' stroke='#222222' stroke-width='5' stroke-linecap='round'/>
+<text x='852' y='561' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#222222' font-weight='bold'>GND rail &#8592; GND</text>
+<circle cx='912' cy='578' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<line x1='912' x2='860' y1='578' y2='578' stroke='#ff7f0e' stroke-width='5' stroke-linecap='round'/>
+<text x='852' y='583' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#ff7f0e' font-weight='bold'>3V3 (CN6 pin 4) &#8592; VCC</text>
+<circle cx='912' cy='600' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<line x1='912' x2='860' y1='600' y2='600' stroke='#9467bd' stroke-width='5' stroke-linecap='round'/>
+<text x='852' y='605' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#9467bd' font-weight='bold'>D7 (PA8) &#8592; SCL</text>
+<circle cx='912' cy='622' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<line x1='912' x2='860' y1='622' y2='622' stroke='#2ca02c' stroke-width='5' stroke-linecap='round'/>
+<text x='852' y='627' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#2ca02c' font-weight='bold'>D5 (PB4) &#8592; SDA</text>
+<text x='740' y='508' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#111' font-weight='bold'>0.96in OLED 128x64 (SSD1306), own I2C bus</text>
+<text x='975' y='680' font-family='Helvetica,Arial,sans-serif' font-size='12' text-anchor='middle' fill='#555'>off until the correct PIN</text>
+<rect x='900' y='800' width='300' height='230' rx='14' fill='#222' stroke='#000'/>
+<rect x='930' y='822' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='955' y='849' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>1</text>
+<rect x='994' y='822' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='1019' y='849' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>2</text>
+<rect x='1058' y='822' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='1083' y='849' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>3</text>
+<rect x='1122' y='822' width='50' height='40' rx='6' fill='#d43c3c'/>
+<text x='1147' y='849' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>A</text>
+<rect x='930' y='872' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='955' y='899' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>4</text>
+<rect x='994' y='872' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='1019' y='899' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>5</text>
+<rect x='1058' y='872' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='1083' y='899' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>6</text>
+<rect x='1122' y='872' width='50' height='40' rx='6' fill='#d43c3c'/>
+<text x='1147' y='899' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>B</text>
+<rect x='930' y='922' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='955' y='949' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>7</text>
+<rect x='994' y='922' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='1019' y='949' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>8</text>
+<rect x='1058' y='922' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='1083' y='949' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>9</text>
+<rect x='1122' y='922' width='50' height='40' rx='6' fill='#d43c3c'/>
+<text x='1147' y='949' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>C</text>
+<rect x='930' y='972' width='50' height='40' rx='6' fill='#d43c3c'/>
+<text x='955' y='999' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>*</text>
+<rect x='994' y='972' width='50' height='40' rx='6' fill='#2d4fd6'/>
+<text x='1019' y='999' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>0</text>
+<rect x='1058' y='972' width='50' height='40' rx='6' fill='#d43c3c'/>
+<text x='1083' y='999' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>#</text>
+<rect x='1122' y='972' width='50' height='40' rx='6' fill='#d43c3c'/>
+<text x='1147' y='999' font-family='Helvetica,Arial,sans-serif' font-size='20' text-anchor='middle' fill='#fff' font-weight='bold'>D</text>
+<rect x='850' y='808' width='40' height='214' fill='#e8e4d8' stroke='#aaa'/>
+<line x1='850' x2='740' y1='822' y2='822' stroke='#17becf' stroke-width='5' stroke-linecap='round'/>
+<circle cx='850' cy='822' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<text x='870' y='827' font-family='Menlo,Consolas,monospace' font-size='12' text-anchor='middle' fill='#111' font-weight='bold'>1</text>
+<text x='730' y='827' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#17becf' font-weight='bold'>D9 &#8592; R1</text>
+<line x1='850' x2='740' y1='848' y2='848' stroke='#17becf' stroke-width='5' stroke-linecap='round'/>
+<circle cx='850' cy='848' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<text x='870' y='853' font-family='Menlo,Consolas,monospace' font-size='12' text-anchor='middle' fill='#111' font-weight='bold'>2</text>
+<text x='730' y='853' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#17becf' font-weight='bold'>D10 &#8592; R2</text>
+<line x1='850' x2='740' y1='874' y2='874' stroke='#17becf' stroke-width='5' stroke-linecap='round'/>
+<circle cx='850' cy='874' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<text x='870' y='879' font-family='Menlo,Consolas,monospace' font-size='12' text-anchor='middle' fill='#111' font-weight='bold'>3</text>
+<text x='730' y='879' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#17becf' font-weight='bold'>D11 &#8592; R3</text>
+<line x1='850' x2='740' y1='900' y2='900' stroke='#17becf' stroke-width='5' stroke-linecap='round'/>
+<circle cx='850' cy='900' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<text x='870' y='905' font-family='Menlo,Consolas,monospace' font-size='12' text-anchor='middle' fill='#111' font-weight='bold'>4</text>
+<text x='730' y='905' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#17becf' font-weight='bold'>D12 &#8592; R4</text>
+<line x1='850' x2='740' y1='926' y2='926' stroke='#e377c2' stroke-width='5' stroke-linecap='round'/>
+<circle cx='850' cy='926' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<text x='870' y='931' font-family='Menlo,Consolas,monospace' font-size='12' text-anchor='middle' fill='#111' font-weight='bold'>5</text>
+<text x='730' y='931' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#e377c2' font-weight='bold'>A0 &#8592; C1</text>
+<line x1='850' x2='740' y1='952' y2='952' stroke='#e377c2' stroke-width='5' stroke-linecap='round'/>
+<circle cx='850' cy='952' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<text x='870' y='957' font-family='Menlo,Consolas,monospace' font-size='12' text-anchor='middle' fill='#111' font-weight='bold'>6</text>
+<text x='730' y='957' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#e377c2' font-weight='bold'>A1 &#8592; C2</text>
+<line x1='850' x2='740' y1='978' y2='978' stroke='#e377c2' stroke-width='5' stroke-linecap='round'/>
+<circle cx='850' cy='978' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<text x='870' y='983' font-family='Menlo,Consolas,monospace' font-size='12' text-anchor='middle' fill='#111' font-weight='bold'>7</text>
+<text x='730' y='983' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#e377c2' font-weight='bold'>A2 &#8592; C3</text>
+<line x1='850' x2='740' y1='1004' y2='1004' stroke='#e377c2' stroke-width='5' stroke-linecap='round'/>
+<circle cx='850' cy='1004' r='5' fill='#c9a227' stroke='#7a5f00'/>
+<text x='870' y='1009' font-family='Menlo,Consolas,monospace' font-size='12' text-anchor='middle' fill='#111' font-weight='bold'>8</text>
+<text x='730' y='1009' font-family='Helvetica,Arial,sans-serif' font-size='14' text-anchor='end' fill='#e377c2' font-weight='bold'>A3 &#8592; C4</text>
+<text x='840' y='766' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#111' font-weight='bold'>4x4 membrane keypad</text>
+<text x='840' y='784' font-family='Helvetica,Arial,sans-serif' font-size='13' fill='#555'>Ribbon pin 1 = leftmost, keys facing you</text>
+<text x='30' y='1048' font-family='Helvetica,Arial,sans-serif' font-size='13' fill='#333'><tspan font-weight='bold'>Power rails:</tspan> Nucleo +5V (CN6 pin 5) to the red rail, GND (CN6 pin 6) to the blue rail. The LCD backpack runs on 5 V (PB8/PB9 are 5 V tolerant).</text>
+<text x='30' y='1070' font-family='Helvetica,Arial,sans-serif' font-size='13' fill='#333'><tspan font-weight='bold'>OLED:</tspan> VCC to 3V3 (CN6 pin 4), not 5 V, and NOT on the LCD's SDA/SCL wires: it has its own bus on D7/D5 so its 3.3 V chip never sees the LCD's 5 V pull-ups.</text>
+<text x='30' y='1092' font-family='Helvetica,Arial,sans-serif' font-size='13' fill='#333'><tspan font-weight='bold'>Keypad:</tspan> no power or resistors needed; the firmware enables the STM32's internal pull-ups.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3ZWY3OTMzYi01NmEyLTQ0Y2YtYWE4Zi1jYTQ0ZGZjOTc2YjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBAOVgkvKJp699zHl6mqs8YAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjMWQ4YWI2MC02MWVhLTQzN2UtYWNhZi02Y2U4ZjE3NjhjYTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoWBeRxjDjpxx9QcixcMpi+AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg1lyPm2fGaPxv6umR3p+IiUyn1jAykXYLqCXhPPYwN0ukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOqEbkr15DzxTaQD294BeccAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDfXTr7VMUlS44x9Vy4BreJuR4nVz7dw5HwnNkmg7I26ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWDbZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjdlZjc5MzNiLTU2YTItNDRjZi1hYThmLWNhNDRkZmM5NzZiOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI0ZGI1ZThjLWU1NzYtNDg1NS05YWNmLWE0YzgwYjZjM2IwZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDWXI+bZ8Zo/G/q6ZHen4iJTKfWMDKRdguoJeE89jA3S6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggOtqVi6df/T13nTVSQQghuPo3qKM/zKfm/vFbrsOxqdeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggUpvgrLqiR/pQnKk5Np4iiMJct+V3VHzA8ckZYztlA9h0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMvnrFobZhfRIC731OmdLuTYq56E0s2eQ8ikO0tQQ/kzyMj2JBLhAuL7u77RqyTMLza9cxN835UqvD39uopI7s4=</c2pa:manifest></metadata></svg>
