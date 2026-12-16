@@ -21,6 +21,4 @@ static inline int gpio_read(const pin_t *p)
     return (int)((p->port->IDR >> p->n) & 1UL);
 }
 
-void board_init(void);
-
 #endif

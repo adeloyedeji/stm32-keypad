@@ -47,6 +47,7 @@ int  keypad_check_lines(char *msg);
 void keypad_last_pos(uint8_t *row, uint8_t *col);   /* 1-based */
 
 /* ---- misc ---- */
+void     board_init(void);           /* clocks, SysTick, LED, UART; call first */
 uint16_t mcu_dev_id(void);
 uint16_t mcu_flash_kb(void);
 void     led_set(int on);
