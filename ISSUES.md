@@ -60,7 +60,6 @@ When no OLED is found, `app_tick()` calls `oled_search()` every 2 s. That calls 
 
 ## 8. Minor code cleanup
 
-- `board_init()` is declared in both `Core/Inc/gpio.h` and `Core/Inc/board.h`.
 - `GLYPH_KEY`, `lcd_clear()`, `lcd_set_cursor()` and `LCD_ROWS` appear unused by the firmware.
 - `reveal_t` is only used for the masking timer and could be simpler.
 - A held key during keypad check is reported as "stuck LOW". This is documented but may confuse users.

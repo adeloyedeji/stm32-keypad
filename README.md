@@ -88,7 +88,10 @@ D14 and D15 are the two pins at the top of the CN5 header, above AREF and GND.
 If CubeIDE asks to migrate or update the toolchain or project, accept it. The project has no `.ioc` file and does not use Hardware Abstraction Library (HAL), so CubeMX code generation is not involved. To get a `.bin`/`.hex` as well: **Project → Properties → C/C++ Build → Settings → MCU Post build outputs**, tick *Convert to binary/Intel Hex*.
 
 ### Without CubeIDE
-* `make` builds `build/keypad_lock.elf/.hex/.bin` with the same compiler flags as CubeIDE (needs `arm-none-eabi-gcc`). `make flash` programs the board with STM32CubeProgrammer. `make test` runs the host-side tests under AddressSanitizer: screens/state machine (58 checks), LCD driver against a simulated HD44780 (28), and OLED driver against a simulated SSD1306 (10; it also prints the OLED screen as ASCII art).
+* `make` builds `build/keypad_lock.elf/.hex/.bin` with the same compiler flags as CubeIDE (needs `arm-none-eabi-gcc`). Header changes trigger a rebuild of the files that include them.
+* `make flash` programs the board with STM32CubeProgrammer's CLI. If `STM32_Programmer_CLI` is not on `PATH`, it uses the copy bundled with STM32CubeIDE (newest version). To use another copy: `make flash PROGRAMMER=/path/to/STM32_Programmer_CLI`.
+* `make test` builds and runs the three host-side tests under AddressSanitizer (needs `gcc`): screens/state machine (62 checks), LCD driver against a simulated HD44780 (28), and OLED driver against a simulated SSD1306 (12; it also prints the OLED screen as ASCII art).
+* `make clean` removes `build/` and the CubeIDE `Debug/` output.
 * Or drag `prebuilt/keypad_lock.bin` onto the **NODE_F401RE** USB drive that the Nucleo shows on your Mac.
 
 ### Serial log
